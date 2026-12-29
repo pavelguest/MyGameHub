@@ -7,7 +7,12 @@
     "ios": "react-native run-ios",
     "lint": "eslint .",
     "start": "react-native start",
-    "test": "jest"
+    "test": "jest",
+    "android:clean": "cd android && ./gradlew clean",
+    "open-apk": "open ./android/app/build/outputs/apk/",
+    "open-aab": "open ./android/app/build/outputs/bundle/",
+    "android:release-apk": "yarn android:clean  &&  cd android &&  ./gradlew assembleRelease  && yarn open-apk",
+    "android:release-aab": "yarn android:clean  &&  cd android &&  ./gradlew bundleRelease  && yarn open-aab"
   },
   "dependencies": {
     "@react-native/new-app-screen": "0.86.0",
