@@ -5,7 +5,10 @@ import { HomeScreenProps } from './HomeScreen.types';
 import { useNavigation } from 'src/navigation/navigation';
 
 const GAMES = [
-  { title: 'Поймай зайцев', url: 'https://pavelguest.github.io/snake/' },
+  { title: 'Поймай зайца', url: 'https://pavelguest.github.io/snake/' },
+  { title: '3 в ряд', url: 'https://pavelguest.github.io/match-3-game/' },
+  { title: 'Найди пару', url: 'https://pavelguest.github.io/memory/' },
+  // { title: 'Тест', url: 'http://192.168.0.196:5173/' },
 ];
 
 const HomeScreen: React.FC<HomeScreenProps> = () => {

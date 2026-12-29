@@ -5,6 +5,7 @@ export const styles = StyleSheet.create({
     flex: 1,
     paddingTop: 15,
     paddingHorizontal: 15,
+    gap: 15,
   },
   button: {
     alignItems: 'center',
